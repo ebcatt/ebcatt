@@ -1,4 +1,4 @@
-Hi, I’m Emily — a Computer Science student with a focus on web development and systems programming. I enjoy building practical applications, from front-end projects to lower-level work in C/C++.
+Hi, I’m Emily — a Computer Science graduate with a focus on web development and systems programming. I enjoy building practical applications, from front-end projects to lower-level work in C/C++.
 
 I’m currently working on projects that involve JavaScript, SQL, and system-level programming, and I’m always looking to improve both my technical skills and how I structure clean, maintainable code.
 
